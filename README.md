@@ -59,4 +59,4 @@ The project includes 13 tests covering:
 - Invalid input handling.
 
 ## Author
-[Yerkin Tulepbergen IT-2610]
+Yerkin Tulepbergen IT-2610
