@@ -71,6 +71,7 @@ public class Main {
         System.out.println("Name: " + p1.getName());
         System.out.println("Price: " + p1.getPrice());
         System.out.println("Quantity: " + p1.getQuantity());
+        System.out.println("Is available: " + p1.isAvailable());
 
         // Test not found and full store
         System.out.println("\n=== EDGE CASES ===");
