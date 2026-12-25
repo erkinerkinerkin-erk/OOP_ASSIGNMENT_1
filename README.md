@@ -3,7 +3,7 @@
 ## Project Description
 This project is a simple Product Store Management System developed in Java.
 
-It allows users to manage products in a store, track product quantities, update prices, apply discounts, and calculate store statistics.
+The program manages products in a store: it tracks quantities, updates prices, applies discounts and calculates statistics.
 
 ## Classes
 
